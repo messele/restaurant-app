@@ -8,7 +8,7 @@ export default function Header() {
     <div className="flex w-full">
     
       <div className="logo w-full flex min-h-8 px-5 py-2 my-4 text-center">
-        <Link className="text-center m-auto ml-0 text-slate-400 p4 bg-accent" to="/">Cool Restaurant</Link>
+        <Link className="text-center m-auto ml-0 text-green-950-400 p4" to="/">Aayale's</Link>
       </div>
      <NavigationMenu className="m-auto">
       <NavigationMenuList>

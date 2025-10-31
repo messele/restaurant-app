@@ -47,7 +47,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 export default function App() {
   return (
     <ApolloProvider client={client}>
-      <div className="flex flex-col w-[80vw] min-h-[50vw] mx-auto my-10 p-2 box-border">
+      <div className="flex flex-col h-screen w-fit mx-auto my-10 p-2 box-border">
         <Header/>
         <Outlet />
       </div>

@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Tibs - Chekena",
+        "description": "Sauteed beef made with Etiopian spices and served with Ethiopian glutton free flat bread (Injera).",
+        "price": "14.99"
+    },
+    {
+        "name": "Kitfo",
+        "description": "Ethiopian dish of finely minced beef marinated Ethiopian chilli (mitmita), butter and other spices.",
+        "price": "15.99"
+    },
+    {
+        "name":"Shero",
+        "description": "Rich and creamy sauce made with cheakpeas and served with Ethiopian glutton free flatbread (Injera).",
+        "price": "12.99"
+    }
+]
